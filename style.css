@@ -1,0 +1,71 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom right, #ffdde1, #ee9ca7);
+    font-family: 'Segoe UI', sans-serif;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.letter {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    width: 500px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    animation: fadeIn 2s ease-in-out;
+}
+
+.letter h1 {
+    color: #ff4e8b;
+}
+
+.letter p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.flower-container {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    top: 0;
+    left: 0;
+}
+
+.flower {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: pink;
+    border-radius: 50%;
+    opacity: 0.7;
+    animation: float 10s infinite linear;
+}
+
+.flower:nth-child(1) { left: 10%; animation-duration: 8s; }
+.flower:nth-child(2) { left: 30%; animation-duration: 12s; }
+.flower:nth-child(3) { left: 60%; animation-duration: 10s; }
+.flower:nth-child(4) { left: 80%; animation-duration: 14s; }
+
+@keyframes float {
+    from {
+        top: -10%;
+        transform: translateY(0) rotate(0deg);
+    }
+    to {
+        top: 110%;
+        transform: translateY(100vh) rotate(360deg);
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
